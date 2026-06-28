@@ -1,0 +1,50 @@
+/* ==========================================
+    History
+========================================== */
+
+.history-list{
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+    margin-top:10px;
+    max-height:180px;
+    overflow-y:auto;
+}
+
+.history-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:12px;
+    padding:8px 12px;
+    border-left:4px solid var(--primary);
+    border-radius:8px;
+    background:var(--bg);
+    cursor:pointer;
+    transition:
+        background var(--transition),
+        transform var(--transition);
+}
+
+.history-item:hover{
+    background:var(--border);
+    transform:translateX(4px);
+}
+
+.history-item .orig{
+    font-weight:600;
+}
+
+.history-item .morse{
+    color:var(--text-secondary);
+    font-family:"Courier New", monospace;
+}
+
+.history-item .badge{
+    padding:2px 8px;
+    border-radius:999px;
+    background:var(--primary);
+    color:#fff;
+    font-size:.7rem;
+    font-weight:600;
+}

@@ -1,0 +1,25 @@
+/* ==========================================
+    LED Indicator
+========================================== */
+
+.led{
+    display:inline-block;
+    width:24px;
+    height:24px;
+    border-radius:50%;
+    background:var(--led-off);
+    box-shadow:
+        inset 0 -2px 4px rgba(0,0,0,.20);
+    transition:
+        background .10s,
+        box-shadow .10s;
+}
+
+.led.on{
+    background:var(--led-on);
+    box-shadow:
+        0 0 8px var(--led-on),
+        0 0 18px var(--led-on),
+        0 0 28px rgba(34,197,94,.5),
+        inset 0 -2px 4px rgba(0,0,0,.20);
+}

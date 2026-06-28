@@ -1,0 +1,54 @@
+/* ==========================================
+    Progress
+========================================== */
+
+.progress-container{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    flex:1;
+    min-width:220px;
+}
+
+.progress-bar{
+    flex:1;
+    height:8px;
+    overflow:hidden;
+    border-radius:999px;
+    background:var(--border);
+}
+
+.progress-fill{
+    width:0%;
+    height:100%;
+    border-radius:999px;
+    background:
+        linear-gradient(
+            90deg,
+            var(--primary),
+            #7c3aed
+        );
+    transition:width .2s linear;
+}
+
+.progress-text{
+    min-width:48px;
+    text-align:right;
+    font-size:.9rem;
+    font-weight:600;
+    color:var(--text-secondary);
+}
+
+.time-remaining{
+    font-size:.9rem;
+    font-weight:500;
+    color:var(--text-secondary);
+}
+
+.playing-indicator{
+    display:none;
+    align-items:center;
+    gap:10px;
+    color:var(--primary);
+    font-weight:600;
+}

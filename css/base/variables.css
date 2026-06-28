@@ -1,0 +1,35 @@
+/* ==========================================
+    Global Variables
+========================================== */
+
+:root {
+
+    /* Colors */
+    --bg: #f5f7fa;
+    --card: #ffffff;
+    --text: #1e293b;
+    --text-secondary: #475569;
+    --border: #cbd5e1;
+    --primary: #2563eb;
+    --primary-hover: #1d4ed8;
+    --led-on: #22c55e;
+    --led-off: #94a3b8;
+
+    /* Radius */
+    --radius: 16px;
+
+    /* Shadow */
+    --shadow: 0 8px 30px rgba(0,0,0,.08);
+
+    /* Animation */
+    --transition: .3s ease;
+
+    /* Font */
+    --font-family:
+        "Segoe UI",
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        sans-serif;
+
+}

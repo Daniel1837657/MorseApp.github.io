@@ -1,0 +1,51 @@
+/* ==========================================
+    Buttons
+========================================== */
+
+.btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:6px;
+    padding:10px 20px;
+    border:none;
+    border-radius:10px;
+    background:var(--primary);
+    color:#fff;
+    cursor:pointer;
+    font-size:.95rem;
+    font-weight:600;
+    transition:all var(--transition);
+}
+
+.btn:hover:not(:disabled){
+    background:var(--primary-hover);
+    transform:translateY(-2px);
+    box-shadow:0 8px 20px rgba(37,99,235,.30);
+}
+
+.btn:active:not(:disabled){
+    transform:translateY(0);
+}
+
+.btn:disabled{
+    opacity:.6;
+    cursor:not-allowed;
+}
+
+.btn-secondary{
+    background:var(--border);
+    color:var(--text);
+}
+
+.btn-secondary:hover:not(:disabled){
+    background:var(--text-secondary);
+    color:#fff;
+}
+
+.btn-group{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-top:12px;
+}

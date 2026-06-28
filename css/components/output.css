@@ -1,0 +1,42 @@
+/* ==========================================
+    Morse Output
+========================================== */
+.morse-output{
+    padding:8px 0;
+    font-family:"Courier New", monospace;
+    font-size:1.4rem;
+    line-height:1.8;
+    letter-spacing:2px;
+    word-break:break-word;
+}
+
+.morse-output .char{
+    display:inline-block;
+    padding:0 2px;
+    transition:all .15s;
+}
+
+.morse-output .char.active{
+    color:#fff;
+    background:var(--primary);
+    border-radius:4px;
+    transform:scale(1.1);
+    box-shadow:0 0 14px var(--primary);
+}
+
+.text-output{
+    padding:8px 0;
+    font-size:1.25rem;
+    font-weight:600;
+    letter-spacing:1px;
+}
+
+.error-msg{
+    display:none;
+    margin-top:10px;
+    padding:8px 14px;
+    border-radius:8px;
+    background:#fee2e2;
+    color:#ef4444;
+    font-weight:600;
+}

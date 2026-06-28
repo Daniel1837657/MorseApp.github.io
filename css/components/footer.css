@@ -1,0 +1,11 @@
+/* ==========================================
+    Footer
+========================================== */
+
+.footer{
+    margin-top:16px;
+    text-align:center;
+    font-size:.82rem;
+    color:var(--text-secondary);
+    line-height:1.6;
+}

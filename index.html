@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Morse Pro</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <main class="app">
+    <header class="header">
+      <h1>▄︻デ Morse Pro</h1>
+      <div class="header-actions">
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle Theme">
+          🌙
+        </button>
+      </div>
+    </header>
+
+    <!-- Translator -->
+    <section class="card">
+      <div class="row">
+        <div class="col">
+          <label for="inputText">Input</label>
+          <textarea id="inputText" placeholder="Type text or Morse code..."></textarea>
+        </div>
+        <div class="col">
+          <label for="outputArea">Output</label>
+          <div id="outputArea" class="morse-output">
+          </div>
+          <div id="textOutput" class="text-output">
+          </div>
+          <div id="errorMsg" class="error-msg">
+          </div>
+        </div>
+      </div>
+      <div class="btn-group">
+        <button id="translateBtn" class="btn" type="button">
+          🔄 Translate
+        </button>
+        <button id="playBtn" class="btn" type="button">
+          ▶ Play
+        </button>
+        <button id="copyBtn" class="btn btn-secondary" type="button">
+          📋 Copy Morse
+        </button>
+        <button id="downloadBtn" class="btn btn-secondary" type="button">
+          💾 Download WAV
+        </button>
+        <button id="clearBtn" class="btn btn-secondary" type="button">
+          🗑 Clear
+        </button>
+      </div>
+      <div class="row controls-row">
+        <div class="col">
+          <label for="direction">
+            Translation Direction
+          </label>
+          <select id="direction">
+            <option value="textToMorse">
+              Text → Morse
+            </option>
+            <option value="morseToText">
+              Morse → Text
+            </option>
+          </select>
+        </div>
+        <div class="col">
+          <label for="wpmSlider">
+            Speed (WPM)
+          </label>
+          <div class="slider-group">
+            <input id="wpmSlider" type="range" min="5" max="40" step="1" value="15">
+            <span id="wpmValue" class="slider-value">
+              15
+            </span>
+          </div>
+        </div>
+        <div class="col">
+          <label for="freqSlider">
+            Frequency (Hz)
+          </label>
+          <div class="slider-group">
+            <input id="freqSlider" type="range" min="400" max="1000" step="50" value="600">
+            <span id="freqValue" class="slider-value">
+              600
+            </span>
+          </div>
+        </div>
+        <div class="col">
+          <label for="volumeSlider">
+            Volume
+          </label>
+          <div class="slider-group">
+            <input id="volumeSlider" type="range" min="0" max="100" step="1" value="80">
+            <span id="volumeValue" class="slider-value">
+              80%
+            </span>
+          </div>
+        </div>
+      </div>
+      <div class="status-panel">
+        <div class="led-status">
+          <span id="led" class="led"></span>
+          <span id="ledLabel">
+            Off
+          </span>
+        </div>
+        <div id="playingIndicator" class="playing-indicator">
+          <span>🔊 Playing...</span>
+        </div>
+        <div class="progress-container">
+          <div class="progress-bar">
+            <div id="progressFill" class="progress-fill">
+            </div>
+          </div>
+          <span id="progressText" class="progress-text">
+            0%
+          </span>
+        </div>
+        <span id="timeRemaining" class="time-remaining">
+          ⏱ 00:00
+        </span>
+      </div>
+    </section>
+
+    <!-- History -->
+    <section class="card">
+      <div class="history-header">
+        <h2>History</h2>
+        <button id="clearHistoryBtn" class="btn btn-secondary" type="button">
+          Clear
+        </button>
+      </div>
+      <div id="historyList" class="history-list">
+        <div class="history-empty">
+          No history yet.
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      Shortcuts:
+      Enter → Translate & Play •
+      Ctrl + C → Copy •
+      Ctrl + S → Download WAV
+    </footer>
+  </main>
+
+  <script type="module" src="js/ui.js"></script>
+
+</body>
+
+</html>

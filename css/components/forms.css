@@ -1,0 +1,36 @@
+/* ==========================================
+    Form Controls
+========================================== */
+
+textarea, select, input{
+    width:100%;
+    padding:10px 14px;
+    border:1px solid var(--border);
+    border-radius:10px;
+    background:var(--bg);
+    color:var(--text);
+    font-family:inherit;
+    font-size:1rem;
+    transition:
+        border var(--transition),
+        background var(--transition),
+        box-shadow var(--transition);
+}
+
+textarea{
+    min-height:90px;
+    resize:vertical;
+    line-height:1.6;
+}
+
+textarea:focus, select:focus, input:focus{
+    outline:none;
+    border-color:var(--primary);
+    box-shadow:
+        0 0 0 3px
+        rgba(37,99,235,.15);
+}
+
+select{
+    cursor:pointer;
+}

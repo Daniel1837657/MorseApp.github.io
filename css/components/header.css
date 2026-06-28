@@ -1,0 +1,42 @@
+/* ==========================================
+    Header
+========================================== */
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-bottom:24px;
+}
+
+.header-actions{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.theme-toggle{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:48px;
+    height:48px;
+    border:1px solid var(--border);
+    border-radius:999px;
+    background:var(--card);
+    color:var(--text);
+    cursor:pointer;
+    font-size:1.2rem;
+    box-shadow:var(--shadow);
+    transition:all var(--transition);
+}
+
+.theme-toggle:hover{
+    transform:scale(1.05);
+}
+
+.theme-toggle:active{
+    transform:scale(.95);
+}
